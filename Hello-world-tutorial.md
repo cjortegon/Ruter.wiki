@@ -11,11 +11,13 @@ Importing this project into eclipse please go to File > New > Java Project and u
 Ruter was designed to work with or without graphical interface. For this tutorial we are going to work with a graphical interface. There so create a new class called Main and extend it from JFrame. There are many ways to implement a JFrame in java, you can use the one you prefer, or you can use the one showed bellow.
 
 First of all create these constants:
+
 	private static final Dimension simulationSize = new Dimension(1000, 1000);
 	private static final Dimension windowSize = new Dimension(900, 600);
 	private static final long FRAME_TIME = Simulation.ACCURACY_HIGH;
 
 And these attributes:
+
 	private Map map;
 	private Simulation simulation;
 	private PathSection firstSection;
