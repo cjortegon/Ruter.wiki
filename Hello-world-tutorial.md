@@ -69,7 +69,7 @@ The first simulation object you need to interact with is Map. One instance of th
 	
 	simulation = new Simulation(this, map, null, simulationSize.width, simulationSize.height, FRAME_TIME);
 
-(Under construction, will be available by October 26, 2015)
+(Under construction, will be available by November 3, 2015)
 
 ## Source
 
