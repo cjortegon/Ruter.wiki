@@ -140,7 +140,7 @@ This implementation uses the _autoDrive_ method from Vehicle, so you only have t
 
 And finally to make all the magic happens invoke the _start()_ method in the _Simulation_ object.
 
-(Under construction, will be available by November 3, 2015)
+(To be continued)
 
 ## Source
 
