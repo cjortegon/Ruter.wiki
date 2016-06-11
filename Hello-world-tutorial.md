@@ -73,7 +73,7 @@ The first simulation object you need to interact with is Map. One instance of th
 
 In the constructor of the class call the methods `initWindow` and `initSimulation` in that order. From the method `paintCanvas` that you created before, lets call the simulation paint method like this: `simulation.repaint(g, 4)` where the number 4 means how many pixels should the render use for each dimension unit of your objects. Now run the code and you should see something like this:
 
-![](https://dl.dropboxusercontent.com/u/13898729/ruter_wiki/t1ss1.png)
+![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/ruter/t1ss1.png)
 
 Now lets add some Vehicles to our simulation, but first we must create a class that implements Driver interface. That is because Vehicles can only run if they have a Driver, simulation even fails in run time if this happens.
 
